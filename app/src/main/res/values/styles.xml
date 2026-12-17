@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.BmiCalculator" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#526AA5</item>
+    </style>
+</resources>

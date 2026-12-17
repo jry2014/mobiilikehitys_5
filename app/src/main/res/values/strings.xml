@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="calculator_title">Bmi calculator</string>
+    <string name="height_label">Height</string>
+    <string name="weight_label">Weight</string>
+    <string name="bmi_result">Your bmi is %1$s</string>
+    <string name="invalid_measurements">Enter a valid height and weight</string>
+</resources>
